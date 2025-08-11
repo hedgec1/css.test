@@ -1,0 +1,129 @@
+.bordered{
+   border: 1px solid red;
+}
+.bor-black{
+    border-color: black;
+}
+.bor-rad10{
+    border-radius: 10px;
+}
+.bordered{
+    border: 1px solid red;
+}
+.bor-red{
+    border-color: red;
+}
+.bor-rad25{
+    border-radius: 25px;
+}
+.bg-deepskyblue{
+    background: deepskyblue;
+}
+.bord-left{
+    border-left: 1px solid;
+}
+.bord-green{
+    border-color: green;
+}
+.bg-azure{
+    background: azure;
+}
+.text-back-black-shad{
+    text-shadow: 3px 5px 0px  black;
+}
+.text-blue-bot-left-shad{
+    text-shadow:  -3px 5px 0px blue;
+}
+.text-green-top-right-shad{
+    text-shadow: 5px -5px 0px green;
+}
+.box-back-black-shad{
+    box-shadow:   3px 5px 0px black;
+}
+.box-green-top-left-shad{
+    box-shadow: 5px -5px 0px green;
+}
+.box-blue-bot-right-shad{
+    box-shadow: -3px 5px 0px blue;
+}
+.bg-azure {
+    background-color: #00aaff;
+    color: white;
+    padding: 20px;
+    display: inline-block;
+    cursor: pointer;
+    text-align: center;
+}
+.square {
+    width: 200px;
+    height: 200px;
+}
+.bordered {
+    border: 2px solid #000;
+}
+@keyframes moveRight {
+    0%   { transform: translateX(0); }
+    50%  { transform: translateX(200px); }
+    100% { transform: translateX(0); }
+}
+.anim-move:active {
+    animation: moveRight 1s ease-in-out forwards;
+}
+@keyframes spin {
+    0%   { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+.anim-spin:active {
+    animation: spin 1s linear forwards;
+}
+@keyframes changeColor {
+    0%   { background-color: #00aaff; }
+    50%  { background-color: #ff6600; }
+    100% { background-color: #00aaff; }
+}
+.anim-chamelion:hover {
+    animation: changeColor 1s ease-in-out infinite;
+}
+@keyframes allEffects {
+    0%   { transform: translateX(0) rotate(0deg); background-color: #00aaff; }
+    25%  { transform: translateX(200px) rotate(90deg); background-color: #ff6600; }
+    50%  { transform: translateX(0) rotate(180deg); background-color: #00ff00; }
+    75%  { transform: translateX(-200px) rotate(270deg); background-color: #ff00ff; }
+    100% { transform: translateX(0) rotate(360deg); background-color: #00aaff; }
+}
+.anim-all:hover {
+    animation: allEffects 3s ease-in-out infinite;
+}
+.box-back-silver-shad{
+    width: 300px;
+    height: 300px;
+    background-color: black;
+    box-shadow:  black;
+}
+.container {
+    display: flex;           
+    flex-wrap: wrap;         
+    gap: 20px;               
+    justify-content: space-around; 
+    align-items: flex-start; 
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card_head {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card_body {
+    font-size: 14px;
+    line-height: 1.4;
+}
